@@ -29,7 +29,10 @@
     "lodash": "^4.18.1",
     "flatted": "^3.4.2",
     "filelist/minimatch": "^5.1.9",
-    "brace-expansion": "^1.1.21"
+    "brace-expansion": "^1.1.21",
+    "cross-spawn@^6.0.5": "^6.0.8",
+    "cross-spawn@^7.0.0": "^7.1.2",
+    "cross-spawn@^7.0.3": "^7.1.2"
   },
   "dependencies": {
     "check-node-version": "3.2.0",
